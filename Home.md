@@ -1,0 +1,1 @@
+![](CalcFin/trabadmin.png)
